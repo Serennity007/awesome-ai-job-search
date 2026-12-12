@@ -6,11 +6,12 @@
 
 **A verified, bilingual field guide to AI tools for resumes, JD matching, interviews and applications — written for new grads, job switchers and career changers.**
 
-[![GitHub stars](https://img.shields.io/github/stars/Serennity007/awesome-ai-job-search?style=flat-square)](https://github.com/Serennity007/awesome-ai-job-search/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/Serennity007/awesome-ai-job-search?style=flat-square)](https://github.com/Serennity007/awesome-ai-job-search)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)
 ![Updated](https://img.shields.io/badge/updated-2026--12--12-blue?style=flat-square)
 ![Entries](https://img.shields.io/badge/entries-46-blueviolet?style=flat-square)
+[![link check](https://img.shields.io/github/actions/workflow/status/Serennity007/awesome-ai-job-search/link-check.yml?style=flat-square&label=link-check)](https://github.com/Serennity007/awesome-ai-job-search/actions/workflows/link-check.yml)
 
 The problem is no longer a shortage of job-search tools — it is 40 open tabs, three rewritten resumes and zero replies. This list keeps only 46 tools that do a job you can actually feel, for the Chinese and English markets, with every link checked on **2026-12-12**. Nothing here is pay-to-play, and nothing here promises an offer.
 
@@ -133,6 +134,8 @@ The problem is no longer a shortage of job-search tools — it is 40 open tabs, 
 - **What we removed:** entries whose official site would not load, had moved to a different product, or was retired. Google Interview Warmup, for example, now redirects to a generic interview-tips article instead of the practice tool, so it is not listed. Sites behind aggressive anti-bot checks that we could not read (several US job boards) were also left out rather than included on reputation.
 - **Limits:** HTTP 200 proves a page still loads, not that every feature works, that a free tier still exists, or that a price is current. Treat `Free tier` as a coarse label and confirm on the official pricing page before paying.
 - **Independence:** no paid placement, no affiliate or referral links, no paid "referral" middlemen and no "guaranteed offer" services. A listing is not an endorsement.
+
+- **This page re-checks itself.** The [`link-check`](.github/workflows/link-check.yml) GitHub Action re-requests every link here every Monday and on README changes; a red run means a link died and is queued for repair.
 
 ## Pitfalls
 

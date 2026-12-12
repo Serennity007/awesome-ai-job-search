@@ -6,11 +6,12 @@
 
 **一份逐个核验过的中英双语求职工具清单——覆盖简历、JD 匹配、面试准备与投递追踪，写给应届生、跳槽者和转行者。**
 
-[![GitHub stars](https://img.shields.io/github/stars/Serennity007/awesome-ai-job-search?style=flat-square)](https://github.com/Serennity007/awesome-ai-job-search/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/Serennity007/awesome-ai-job-search?style=flat-square)](https://github.com/Serennity007/awesome-ai-job-search)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)
 ![Updated](https://img.shields.io/badge/updated-2026--12--12-blue?style=flat-square)
 ![Entries](https://img.shields.io/badge/entries-46-blueviolet?style=flat-square)
+[![link check](https://img.shields.io/github/actions/workflow/status/Serennity007/awesome-ai-job-search/link-check.yml?style=flat-square&label=link-check)](https://github.com/Serennity007/awesome-ai-job-search/actions/workflows/link-check.yml)
 
 现在的难处早已不是"没有工具"，而是开了 40 个标签页、改了三版简历，仍然没有回复。这份清单只留 46 个真能省下时间、提高判断质量的工具，兼顾国内市场与英文求职，全部链接在 **2026-12-12** 实测可访问。没有付费收录，也没有"保 offer"。
 
@@ -133,6 +134,8 @@
 - **删掉了什么：** 官网打不开的、已下线或已转型的条目不收录。例如 Google Interview Warmup 现在跳转到一篇泛泛的面试技巧文章，练习功能已不在，所以没有列入；几个反爬严格、无法读取内容的美国招聘站也直接放弃，而不是靠名气收录。
 - **局限：** HTTP 200 只能证明页面还在，不能证明功能没变、免费档还在、价格没涨。`免费档` 只是粗粒度标签，付费前请以官网价格页为准。
 - **不收什么：** 付费收录、返佣/affiliate 链接、收费"内推"中介、任何"保 offer"服务。出现在清单里不等于背书。
+
+- **本页会自检。** [`link-check`](.github/workflows/link-check.yml) GitHub Action 每周一和 README 变更时重新请求所有链接；变红说明有链接失效、等待修复。
 
 ## 避坑
 
