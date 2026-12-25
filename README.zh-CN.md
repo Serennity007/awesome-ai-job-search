@@ -10,10 +10,10 @@
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)
 ![Updated](https://img.shields.io/badge/updated-2026--12--12-blue?style=flat-square)
-![Entries](https://img.shields.io/badge/entries-46-blueviolet?style=flat-square)
+![Entries](https://img.shields.io/badge/entries-47-blueviolet?style=flat-square)
 [![link check](https://img.shields.io/github/actions/workflow/status/Serennity007/awesome-ai-job-search/link-check.yml?style=flat-square&label=link-check)](https://github.com/Serennity007/awesome-ai-job-search/actions/workflows/link-check.yml)
 
-现在的难处早已不是"没有工具"，而是开了 40 个标签页、改了三版简历，仍然没有回复。这份清单只留 46 个真能省下时间、提高判断质量的工具，兼顾国内市场与英文求职，全部链接在 **2026-12-12** 实测可访问。没有付费收录，也没有"保 offer"。
+现在的难处早已不是"没有工具"，而是开了 40 个标签页、改了三版简历，仍然没有回复。这份清单只留 47 个真能省下时间、提高判断质量的工具，兼顾国内市场与英文求职，全部链接在 **2026-12-12** 实测可访问。没有付费收录，也没有"保 offer"。
 
 ## 目录
 
@@ -86,6 +86,7 @@
 | [Welcome to the Jungle](https://www.welcometothejungle.com/) | 先讲公司文化与技术栈的招聘站，欧洲岗位尤其全。 | free | Web |
 | [Built In](https://builtin.com/) | 科技岗位搜索 + 公司调研、薪资数据和城市分站。 | free | Web |
 | [Himalayas](https://himalayas.app/) | 远程岗位板，附带免费的 AI 求职工具与公司档案。 | free | Web |
+| [OpeningsFirst](https://openingsfirst.com/) | 在 ChatGPT 或 Claude 里找工作：岗位来自公司官网招聘页，并协助定制简历、准备申请。 | limited | Web |
 | [BOSS直聘](https://www.zhipin.com/) | 国内直聊式招聘 App，直接和用人方沟通，不用等邮件。 | free | Web + App |
 | [实习僧](https://www.shixiseng.com/) | 面向大学生的实习与校招平台。 | free | Web + App |
 | [牛客 Nowcoder](https://www.nowcoder.com/) | 国内校招信息、笔试题库、面经与岗位汇总。 | free | Web + App |
