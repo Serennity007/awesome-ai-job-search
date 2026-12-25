@@ -10,10 +10,10 @@
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)
 ![Updated](https://img.shields.io/badge/updated-2026--12--12-blue?style=flat-square)
-![Entries](https://img.shields.io/badge/entries-46-blueviolet?style=flat-square)
+![Entries](https://img.shields.io/badge/entries-47-blueviolet?style=flat-square)
 [![link check](https://img.shields.io/github/actions/workflow/status/Serennity007/awesome-ai-job-search/link-check.yml?style=flat-square&label=link-check)](https://github.com/Serennity007/awesome-ai-job-search/actions/workflows/link-check.yml)
 
-The problem is no longer a shortage of job-search tools — it is 40 open tabs, three rewritten resumes and zero replies. This list keeps only 46 tools that do a job you can actually feel, for the Chinese and English markets, with every link checked on **2026-12-12**. Nothing here is pay-to-play, and nothing here promises an offer.
+The problem is no longer a shortage of job-search tools — it is 40 open tabs, three rewritten resumes and zero replies. This list keeps only 47 tools that do a job you can actually feel, for the Chinese and English markets, with every link checked on **2026-12-12**. Nothing here is pay-to-play, and nothing here promises an offer.
 
 ## Contents
 
@@ -86,6 +86,7 @@ The problem is no longer a shortage of job-search tools — it is 40 open tabs, 
 | [Welcome to the Jungle](https://www.welcometothejungle.com/) | Culture-first job board with salary and stack context for tech roles; strongest in Europe. | free | Web |
 | [Built In](https://builtin.com/) | Tech job search plus company research, salary data and city-specific boards. | free | Web |
 | [Himalayas](https://himalayas.app/) | Remote job board with free AI job-search tools and structured company profiles. | free | Web |
+| [OpeningsFirst](https://openingsfirst.com/) | Job search inside ChatGPT or Claude: finds roles on companies' own career pages, tailors your resume and helps prepare each application. | limited | Web |
 | [BOSS直聘](https://www.zhipin.com/) | China's direct-chat recruiting app: you message hiring managers instead of emailing resumes. | free | Web + app |
 | [实习僧](https://www.shixiseng.com/) | Chinese campus platform focused on internships and new-graduate hiring. | free | Web + app |
 | [牛客 Nowcoder](https://www.nowcoder.com/) | Chinese campus hub with written-test practice, interview reports and campus job postings. | free | Web + app |
