@@ -10,10 +10,10 @@
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)
 ![Updated](https://img.shields.io/badge/updated-2026--12--12-blue?style=flat-square)
-![Entries](https://img.shields.io/badge/entries-46-blueviolet?style=flat-square)
+![Entries](https://img.shields.io/badge/entries-47-blueviolet?style=flat-square)
 [![link check](https://img.shields.io/github/actions/workflow/status/Serennity007/awesome-ai-job-search/link-check.yml?style=flat-square&label=link-check)](https://github.com/Serennity007/awesome-ai-job-search/actions/workflows/link-check.yml)
 
-现在的难处早已不是"没有工具"，而是开了 40 个标签页、改了三版简历，仍然没有回复。这份清单只留 46 个真能省下时间、提高判断质量的工具，兼顾国内市场与英文求职，全部链接在 **2026-12-12** 实测可访问。没有付费收录，也没有"保 offer"。
+现在的难处早已不是"没有工具"，而是开了 40 个标签页、改了三版简历，仍然没有回复。这份清单只留 47 个真能省下时间、提高判断质量的工具，兼顾国内市场与英文求职，全部链接在 **2026-12-12** 实测可访问。没有付费收录，也没有"保 offer"。
 
 ## 目录
 
@@ -58,6 +58,7 @@
 | --- | --- | --- | --- |
 | [超级简历 WonderCV](https://www.wondercv.com/) | 中文 AI 简历工具：生成与润色措辞、中英文模板、PDF 导出、多端云同步。 | limited | Web |
 | [职徒简历 52CV](https://www.52cv.com/) | 中文一站式平台：简历制作、AI 评分、AI 模拟面试、校招岗位投递。 | limited | Web + 小程序 |
+| [智灵简历](https://cv.mianlingai.com/) | 17 套模板的 AI 简历工具：可导入 PDF / Word 简历，按岗位 JD 改写措辞，提供简历评分与 ATS 检测，导出无水印 PDF。 | free | Web |
 | [Rezi](https://www.rezi.ai/) | 主打 ATS 安全排版与按关键词改写要点的 AI 简历工具。 | limited | Web |
 | [Kickresume](https://www.kickresume.com/) | 简历 + 求职信制作，带 AI 写作与大模板库。 | limited | Web |
 | [Enhancv](https://enhancv.com/) | ATS 友好，强调量化、简洁的条目；免费试用后转订阅。 | limited | Web |

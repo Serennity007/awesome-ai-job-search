@@ -10,10 +10,10 @@
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)
 ![Updated](https://img.shields.io/badge/updated-2026--12--12-blue?style=flat-square)
-![Entries](https://img.shields.io/badge/entries-46-blueviolet?style=flat-square)
+![Entries](https://img.shields.io/badge/entries-47-blueviolet?style=flat-square)
 [![link check](https://img.shields.io/github/actions/workflow/status/Serennity007/awesome-ai-job-search/link-check.yml?style=flat-square&label=link-check)](https://github.com/Serennity007/awesome-ai-job-search/actions/workflows/link-check.yml)
 
-The problem is no longer a shortage of job-search tools — it is 40 open tabs, three rewritten resumes and zero replies. This list keeps only 46 tools that do a job you can actually feel, for the Chinese and English markets, with every link checked on **2026-12-12**. Nothing here is pay-to-play, and nothing here promises an offer.
+The problem is no longer a shortage of job-search tools — it is 40 open tabs, three rewritten resumes and zero replies. This list keeps only 47 tools that do a job you can actually feel, for the Chinese and English markets, with every link checked on **2026-12-12**. Nothing here is pay-to-play, and nothing here promises an offer.
 
 ## Contents
 
@@ -58,6 +58,7 @@ The problem is no longer a shortage of job-search tools — it is 40 open tabs, 
 | --- | --- | --- | --- |
 | [超级简历 WonderCV](https://www.wondercv.com/) | Chinese AI resume builder: generates and rewrites bullet content, bilingual templates, PDF export, cloud sync. | limited | Web |
 | [职徒简历 52CV](https://www.52cv.com/) | Chinese all-in-one platform: resume building, AI scoring, AI mock interviews and campus job delivery. | limited | Web + mobile |
+| [智灵简历](https://cv.mianlingai.com/) | AI resume builder with 17 templates: imports PDF/Word resumes, rewrites wording for a pasted job description, scores and runs ATS checks, exports watermark-free PDF. | free | Web |
 | [Rezi](https://www.rezi.ai/) | AI resume builder focused on ATS-safe formatting and keyword-driven bullet rewriting. | limited | Web |
 | [Kickresume](https://www.kickresume.com/) | Resume and cover-letter builder with an AI writer and a large library of recruiter-oriented templates. | limited | Web |
 | [Enhancv](https://enhancv.com/) | ATS-friendly builder that pushes concise, quantified bullets; free trial, then subscription. | limited | Web |
